@@ -1,0 +1,103 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Materi Bahasa Indonesia lengkap dari berkas sumber, dengan modul dan kuis interaktif.">
+  <title>Ruang Bahasa â€” Modul Belajar Bahasa Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="materi-lengkap.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Ruang Bahasa, beranda">
+      <span class="brand-mark" aria-hidden="true">Rb</span>
+      <span>ruang<span class="brand-light">bahasa</span></span>
+    </a>
+    <span class="topbar-note">MODUL BELAJAR MANDIRI</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">BAHASA INDONESIA Â· BELAJAR DENGAN TERARAH</p>
+        <h1>Pahami materinya.<br><span>Uji pemahamanmu.</span></h1>
+        <p class="hero-description">Baca materi lengkap berdasarkan berkas sumber, lalu uji pemahamanmu lewat kuis.</p>
+        <div class="hero-stats">
+          <div><strong id="moduleCount">11</strong><span>modul belajar</span></div>
+          <div><strong id="questionCount">50+</strong><span>soal latihan</span></div>
+          <div><strong>100%</strong><span>berdasarkan materi ZIP</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="book-card">
+          <span class="book-kicker">CATATAN BELAJAR</span>
+          <span class="book-title">Kata yang<br>tepat, gagasan<br>yang kuat.</span>
+          <span class="book-line"></span>
+          <span class="book-foot">BAHASA INDONESIA</span>
+        </div>
+        <span class="art-dot dot-one"></span><span class="art-dot dot-two"></span>
+      </div>
+    </section>
+
+    <section class="workspace" aria-label="Materi dan kuis">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow">PILIH CARA BELAJARMU</p>
+          <h2>Mulai dari yang kamu butuhkan</h2>
+        </div>
+        <div class="view-switch" role="tablist" aria-label="Tampilan belajar">
+          <button class="view-tab active" id="learnTab" role="tab" aria-selected="true" aria-controls="learnView">ðŸ“– <span>Materi</span></button>
+          <button class="view-tab" id="quizTab" role="tab" aria-selected="false" aria-controls="quizView">âœï¸ <span>Kuis</span></button>
+        </div>
+      </div>
+
+      <div id="learnView" class="view-panel" role="tabpanel" aria-labelledby="learnTab">
+        <aside class="module-sidebar">
+          <label class="search-wrap" for="topicSearch">
+            <span aria-hidden="true">âŒ•</span>
+            <input id="topicSearch" type="search" placeholder="Cari topik..." autocomplete="off">
+          </label>
+          <p class="sidebar-label">DAFTAR MODUL <span id="visibleCount"></span></p>
+          <nav id="moduleNav" class="module-nav" aria-label="Daftar modul materi"></nav>
+          <div class="sidebar-tip"><span>âœ¦</span><p><strong>Tips belajar</strong><br>Baca materi dan sumber lengkapnya, lalu coba kuis.</p></div>
+        </aside>
+        <article id="lessonContent" class="lesson-card" aria-live="polite"></article>
+      </div>
+
+      <section id="quizView" class="quiz-view view-panel" role="tabpanel" aria-labelledby="quizTab" hidden>
+        <div class="quiz-intro">
+          <div class="quiz-icon" aria-hidden="true">?</div>
+          <div>
+            <p class="eyebrow dark-eyebrow">LATIHAN PEMAHAMAN</p>
+            <h3>Kuis Bahasa Indonesia</h3>
+            <p>Pilih satu jawaban terbaik. Setiap jawaban disertai pembahasan singkat agar kamu bisa belajar dari hasilnya.</p>
+          </div>
+        </div>
+        <div class="quiz-controls">
+          <label for="quizTopic">Pilih cakupan kuis</label>
+          <select id="quizTopic" aria-label="Pilih topik kuis"></select>
+          <button class="primary-button" id="startQuiz">Mulai kuis <span aria-hidden="true">â†’</span></button>
+        </div>
+        <div id="quizStage" class="quiz-stage">
+          <div class="empty-quiz">
+            <span aria-hidden="true">âœ¦</span>
+            <h4>Siap menguji pemahaman?</h4>
+            <p>Pilih satu topik untuk latihan terarah atau pilih semua materi untuk kuis lengkap.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>RUANG BAHASA</span>
+    <span>Belajar sedikit demi sedikit, paham lebih dalam.</span>
+  </footer>
+</body>
+</html>
